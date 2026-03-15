@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import { Search, ChevronDown, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
-import teamLogo from '@/assets/0092f9a3cc22f68758f203bd228f5aa5978b617f.png';
+import teamLogo from '@/assets/0092f9a3cc22f68758f203bd228f5aa5978b617f.webp';
 
 const Navbar = () => {
   const [isSearchOpen, setIsSearchOpen] = useState(false);

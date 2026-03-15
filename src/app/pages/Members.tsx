@@ -12,34 +12,34 @@ import {
 import Footer from "../components/Footer";
 
 // Faculty member images
-import sonarExpert from "@/assets/4193917e4e269e831297c077cb70568fcfa2e442.png";
-import roboticsExpert from "@/assets/8dc30afa90a93ce099f137c93f3367932cba142e.png";
+import sonarExpert from "@/assets/4193917e4e269e831297c077cb70568fcfa2e442.webp";
+import roboticsExpert from "@/assets/8dc30afa90a93ce099f137c93f3367932cba142e.webp";
 
 // Leadership images
-import coordinator from "@/assets/3983d070a611f4e52c6e6adc35af9d3bbb06e7e3.png";
-import mominulHimel from "@/assets/6765d84c0b99a09b396ae18b65fdae6620c7f2a1.png";
+import coordinator from "@/assets/3983d070a611f4e52c6e6adc35af9d3bbb06e7e3.webp";
+import mominulHimel from "@/assets/6765d84c0b99a09b396ae18b65fdae6620c7f2a1.webp";
 
 // Team member images
-import fahadDipta from "@/assets/86f3e80a2928c12a50c2571724cfd555315a06bd.png";
-import mdMohsin from "@/assets/6c505ca95bc247523ead6c20784f5294f020fe5b.png";
-import unjumOmi from "@/assets/200787767e8cb69a8b91bf2edb67d125720d54fc.png";
-import arghyaGhosh from "@/assets/bd6031090625002db0296568b4fe5dfe47ebb6f8.png";
-import touhid from "@/assets/7cf4b9f4a0bde69a56dceef11606e0327743a329.png";
-import sajidulHaque from "@/assets/d38f0f77b4c2c4d0f75f604a7036514ad1e93096.png";
-import rubaidAhmed from "@/assets/b7ab919fbc621518c8d89dc6e82ca97fa7b74cee.png";
-import sourovSarker from "@/assets/c06236fc25b239110e35413c814d00fa9538d433.png";
-import meherabApi from "@/assets/a75309d61565916dd81f4e58df49e43b697615cf.png";
-import ziaulKarim from "@/assets/11c1bff7d0076ed857395864e674bdd51c3b85ed.png";
-import julietFlorina from "@/assets/02185034371dd2d84e42847d6afe28ec86ee6a77.png";
-import tahsinReza from "@/assets/288cdbe3cf0e03119c22697bb8b3ea1a548dc461.png";
-import kawsarZidan from "@/assets/f55b7b6933dc0f9c1e836e9bed2a5d419d0355c2.png";
-import marufMajid from "@/assets/6b722d610c3e96d304483ed64073966ce58d24de.png";
-import mirajMahin from "@/assets/fd5f467e8d1676d402e6633b38f1d8ee7a6be577.png";
-import shozibRahman from "@/assets/b15641084368cfc773f7e43d289a1d9728d4a3b6.png";
-import mesbahAhmed from "@/assets/f40a3c51856399902eba0bbb9a9489ec22d48e94.png";
-import fahadDiptaNew from "@/assets/ae34e725f2729be7f7adf1cb47031b9aa24e27ad.png";
-import shaIbnaMaruf from "@/assets/1c48a0316fad4ede6ecd2cf2dc960229698b9909.png";
-import sianWahadat from "@/assets/e578f090028b8360346dbbae259a4b0b87c7e107.png";
+import fahadDipta from "@/assets/86f3e80a2928c12a50c2571724cfd555315a06bd.webp";
+import mdMohsin from "@/assets/6c505ca95bc247523ead6c20784f5294f020fe5b.webp";
+import unjumOmi from "@/assets/200787767e8cb69a8b91bf2edb67d125720d54fc.webp";
+import arghyaGhosh from "@/assets/bd6031090625002db0296568b4fe5dfe47ebb6f8.webp";
+import touhid from "@/assets/7cf4b9f4a0bde69a56dceef11606e0327743a329.webp";
+import sajidulHaque from "@/assets/d38f0f77b4c2c4d0f75f604a7036514ad1e93096.webp";
+import rubaidAhmed from "@/assets/b7ab919fbc621518c8d89dc6e82ca97fa7b74cee.webp";
+import sourovSarker from "@/assets/c06236fc25b239110e35413c814d00fa9538d433.webp";
+import meherabApi from "@/assets/a75309d61565916dd81f4e58df49e43b697615cf.webp";
+import ziaulKarim from "@/assets/11c1bff7d0076ed857395864e674bdd51c3b85ed.webp";
+import julietFlorina from "@/assets/02185034371dd2d84e42847d6afe28ec86ee6a77.webp";
+import tahsinReza from "@/assets/288cdbe3cf0e03119c22697bb8b3ea1a548dc461.webp";
+import kawsarZidan from "@/assets/f55b7b6933dc0f9c1e836e9bed2a5d419d0355c2.webp";
+import marufMajid from "@/assets/6b722d610c3e96d304483ed64073966ce58d24de.webp";
+import mirajMahin from "@/assets/fd5f467e8d1676d402e6633b38f1d8ee7a6be577.webp";
+import shozibRahman from "@/assets/b15641084368cfc773f7e43d289a1d9728d4a3b6.webp";
+import mesbahAhmed from "@/assets/f40a3c51856399902eba0bbb9a9489ec22d48e94.webp";
+import fahadDiptaNew from "@/assets/ae34e725f2729be7f7adf1cb47031b9aa24e27ad.webp";
+import shaIbnaMaruf from "@/assets/1c48a0316fad4ede6ecd2cf2dc960229698b9909.webp";
+import sianWahadat from "@/assets/e578f090028b8360346dbbae259a4b0b87c7e107.webp";
 
 const Members = () => {
   const facultyMembers = [

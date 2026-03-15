@@ -11,10 +11,10 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import Footer from "../components/Footer";
 
 // Import ferry and submarine images
-import wfsa2026Image from "@/assets/39946ede35e7b955699dae5799d3d3abbbd3c45c.png";
-import wfsa2024Image from "@/assets/0dd8deea2f997a5c48f97399b449faf30811743d.png";
-import wfsa2025Image from "@/assets/a70417a88161a521e909ebf3e10e2adb0ddd01f6.png";
-import robosub2026Image from "@/assets/aae2be78f445061d9e19a68055e1d61738c56aa0.png";
+import wfsa2026Image from "@/assets/39946ede35e7b955699dae5799d3d3abbbd3c45c.webp";
+import wfsa2024Image from "@/assets/0dd8deea2f997a5c48f97399b449faf30811743d.webp";
+import wfsa2025Image from "@/assets/a70417a88161a521e909ebf3e10e2adb0ddd01f6.webp";
+import robosub2026Image from "@/assets/aae2be78f445061d9e19a68055e1d61738c56aa0.webp";
 
 const Home = () => {
   const [currentSlide, setCurrentSlide] = useState(0);

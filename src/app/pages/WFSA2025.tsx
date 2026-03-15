@@ -4,8 +4,8 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import Footer from "../components/Footer";
 
 // Import ferry image
-import ferryHeroImage from "@/assets/ef081b22dde9e51fd21dfc0737ff828e560a63ef.png";
-import teamPhotoWithFlag from "@/assets/fff8a819f598251b9a912707ba9df8795776f52d.png";
+import ferryHeroImage from "@/assets/ef081b22dde9e51fd21dfc0737ff828e560a63ef.webp";
+import teamPhotoWithFlag from "@/assets/fff8a819f598251b9a912707ba9df8795776f52d.webp";
 
 const WFSA2025 = () => {
   return (

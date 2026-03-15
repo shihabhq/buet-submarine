@@ -7,9 +7,9 @@ import {
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import Footer from "../components/Footer";
 import { useState, useEffect } from "react";
-import sponsorImg1 from "@/assets/4e2900d28fd2aad54a10ae7ebc3c636b1541933a.png";
-import sponsorImg2 from "@/assets/058ce268c11cfd4bcc6cf8235d3d9a95a43f3e03.png";
-import sponsorImg3 from "@/assets/07d5f73c72932623edaf345f0e55006d9b2e66ee.png";
+import sponsorImg1 from "@/assets/4e2900d28fd2aad54a10ae7ebc3c636b1541933a.webp";
+import sponsorImg2 from "@/assets/058ce268c11cfd4bcc6cf8235d3d9a95a43f3e03.webp";
+import sponsorImg3 from "@/assets/07d5f73c72932623edaf345f0e55006d9b2e66ee.webp";
 
 const Sponsor = () => {
   const [currentSlide, setCurrentSlide] = useState(0);

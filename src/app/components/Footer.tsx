@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Facebook, Twitter, Instagram, Linkedin, Youtube, Mail, Phone, MapPin, Github } from 'lucide-react';
 import { Link } from 'react-router';
-import teamLogo from '@/assets/0092f9a3cc22f68758f203bd228f5aa5978b617f.png';
+import teamLogo from '@/assets/0092f9a3cc22f68758f203bd228f5aa5978b617f.webp';
 import ShipMarquee from './ShipMarquee';
 
 const Footer = ({ marqueeBackground }: { marqueeBackground?: string } = {}) => {

@@ -4,15 +4,15 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import Footer from "../components/Footer";
 
 // Team member images
-import abuRaselImage from "@/assets/edb076d15495cd58083ddf60d02315327d8071c5.png";
-import jubairAwalImage from "@/assets/ba7a6825fa3fa0f855297c1eaeec5ca3f9617cbb.png";
-import affifOmeoImage from "@/assets/08d5f245176ebb6094b85ec1502d460daacd444c.png";
-import mahmudulShahedImage from "@/assets/2995f8845b82073e7bbbcac5d9e14a9f00cc20a4.png";
-import abdulKaderImage from "@/assets/4c9bf72b01b54f55c3ca6f421c3c80cce92b3242.png";
-import atiqurRahmanImage from "@/assets/73537251e3ab1a2739a16785ff890d42fa727f43.png";
-import safayetShishirImage from "@/assets/fdf11604b6534a82987c060b355d8f81f76b6356.png";
-import kawsarZidanImage from "@/assets/8bdd34f0ac64f15a25a85848b1ac26b945b98abe.png";
-import teamPhotoWithFlag from "@/assets/fff8a819f598251b9a912707ba9df8795776f52d.png";
+import abuRaselImage from "@/assets/edb076d15495cd58083ddf60d02315327d8071c5.webp";
+import jubairAwalImage from "@/assets/ba7a6825fa3fa0f855297c1eaeec5ca3f9617cbb.webp";
+import affifOmeoImage from "@/assets/08d5f245176ebb6094b85ec1502d460daacd444c.webp";
+import mahmudulShahedImage from "@/assets/2995f8845b82073e7bbbcac5d9e14a9f00cc20a4.webp";
+import abdulKaderImage from "@/assets/4c9bf72b01b54f55c3ca6f421c3c80cce92b3242.webp";
+import atiqurRahmanImage from "@/assets/73537251e3ab1a2739a16785ff890d42fa727f43.webp";
+import safayetShishirImage from "@/assets/fdf11604b6534a82987c060b355d8f81f76b6356.webp";
+import kawsarZidanImage from "@/assets/8bdd34f0ac64f15a25a85848b1ac26b945b98abe.webp";
+import teamPhotoWithFlag from "@/assets/fff8a819f598251b9a912707ba9df8795776f52d.webp";
 
 const WFSA2025Team = () => {
   const facultyAdvisor = {

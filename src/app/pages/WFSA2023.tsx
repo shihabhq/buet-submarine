@@ -6,8 +6,8 @@ import {
 } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 // Import ferry image
-import ferryImage from "@/assets/39946ede35e7b955699dae5799d3d3abbbd3c45c.png";
-import teamPhoto from "@/assets/fb175d9f4423ee7dca7eda6d4534e340113a400d.png";
+import ferryImage from "@/assets/39946ede35e7b955699dae5799d3d3abbbd3c45c.webp";
+import teamPhoto from "@/assets/fb175d9f4423ee7dca7eda6d4534e340113a400d.webp";
 
 const WFSA2023 = () => {
   return (

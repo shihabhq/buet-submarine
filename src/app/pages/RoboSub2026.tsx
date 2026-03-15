@@ -8,15 +8,15 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import Footer from "../components/Footer";
 
 // // Faculty member images
-// import sonarExpert from "@/assets/4193917e4e269e831297c077cb70568fcfa2e442.png";
-// import roboticsExpert from "@/assets/8dc30afa90a93ce099f137c93f3367932cba142e.png";
-// import coordinator from "@/assets/3983d070a611f4e52c6e6adc35af9d3bbb06e7e3.png";
+// import sonarExpert from "@/assets/4193917e4e269e831297c077cb70568fcfa2e442.webp";
+// import roboticsExpert from "@/assets/8dc30afa90a93ce099f137c93f3367932cba142e.webp";
+// import coordinator from "@/assets/3983d070a611f4e52c6e6adc35af9d3bbb06e7e3.webp";
 
 // RoboSub 2026 logo
-import robosubLogo from "@/assets/cb61073f0ec258356897d0b660b0390f30abdf64.png";
+import robosubLogo from "@/assets/cb61073f0ec258356897d0b660b0390f30abdf64.webp";
 
 // RoboSub vessel design
-import vesselDesign from "@/assets/aae2be78f445061d9e19a68055e1d61738c56aa0.png";
+import vesselDesign from "@/assets/aae2be78f445061d9e19a68055e1d61738c56aa0.webp";
 
 const RoboSub2026 = () => {
   return (
